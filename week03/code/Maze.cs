@@ -33,6 +33,10 @@ public class Maze
     public void MoveLeft()
     {
         // FILL IN CODE
+        if (!_mazeMap[(_currX, _currY)][0])
+            throw new InvalidOperationException("Cant go that way!");
+
+        _currX--;
     }
 
     /// <summary>

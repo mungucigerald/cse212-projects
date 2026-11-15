@@ -24,7 +24,15 @@
 
     private static int CountDuplicates(int[] data)
     {
-        // Add code here.
-        return 0;
+        var unique = new HashSet<int>();
+        var dubplicateCount = 0;
+        foreach (var n in data)
+        {
+            if (unique.Contains(n))
+                dubplicateCount++;
+            else
+                unique.Add(n);
+        }
+        return dubplicateCount;
     }
 }
